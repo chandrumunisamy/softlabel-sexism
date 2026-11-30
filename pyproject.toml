@@ -1,0 +1,11 @@
+[project]
+name = "softlabel-sexism"
+version = "0.1.0"
+description = "Disagreement-aware sexism detection (EDOS) served as an API"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 130
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

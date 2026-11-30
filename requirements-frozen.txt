@@ -1,0 +1,2 @@
+# only for the frozen-encoder experiment (scripts/embed_edos.py, SOFTLABEL_MODEL=frozen)
+llama-cpp-python==0.3.16

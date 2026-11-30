@@ -1,0 +1,26 @@
+  alpha=0.0 epoch 1/3 loss 0.4097 (298s)
+    dev macro-F1 0.8002 (thr 0.5)
+  alpha=0.0 epoch 2/3 loss 0.2785 (301s)
+    dev macro-F1 0.7971 (thr 0.31)
+  alpha=0.0 epoch 3/3 loss 0.2051 (309s)
+    dev macro-F1 0.7997 (thr 0.6)
+Fine-tuned MiniLM, hard labels (CE)                  ep 1 test F1 0.7968 [0.782,0.811] softCE 0.3992 KL 0.2583 ECE 0.0555 r 0.717
+Fine-tuned MiniLM, hard labels (CE), T=1.2           ep 1 test F1 0.7968 [0.782,0.811] softCE 0.3906 KL 0.2498 ECE 0.0697 r 0.720
+  alpha=0.7 epoch 1/3 loss 0.4271 (299s)
+    dev macro-F1 0.7911 (thr 0.36)
+  alpha=0.7 epoch 2/3 loss 0.3258 (297s)
+    dev macro-F1 0.7973 (thr 0.4)
+  alpha=0.7 epoch 3/3 loss 0.2789 (294s)
+    dev macro-F1 0.8033 (thr 0.57)
+Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard         ep 3 test F1 0.8142 [0.799,0.828] softCE 0.3829 KL 0.2420 ECE 0.0372 r 0.737
+Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard, T=1.35 ep 3 test F1 0.8138 [0.798,0.828] softCE 0.3646 KL 0.2237 ECE 0.0503 r 0.743
+  alpha=1.0 epoch 1/3 loss 0.4375 (289s)
+    dev macro-F1 0.7883 (thr 0.33)
+  alpha=1.0 epoch 2/3 loss 0.3401 (291s)
+    dev macro-F1 0.7934 (thr 0.55)
+  alpha=1.0 epoch 3/3 loss 0.2961 (292s)
+    dev macro-F1 0.7978 (thr 0.57)
+Fine-tuned MiniLM, soft labels (KL)                  ep 3 test F1 0.8097 [0.795,0.823] softCE 0.3759 KL 0.2351 ECE 0.0350 r 0.738
+Fine-tuned MiniLM, soft labels (KL), T=1.3           ep 3 test F1 0.8084 [0.793,0.822] softCE 0.3637 KL 0.2229 ECE 0.0479 r 0.742
+  Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard vs fine-tuned hard: +0.0174 [+0.0064, +0.0281]
+  Fine-tuned MiniLM, soft labels (KL) vs fine-tuned hard: +0.0129 [+0.0018, +0.0239]

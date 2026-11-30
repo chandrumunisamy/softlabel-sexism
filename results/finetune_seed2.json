@@ -1,0 +1,161 @@
+{
+  "model": "models/all-MiniLM-L6-v2",
+  "epochs_max": 3,
+  "seed": 2,
+  "results": [
+    {
+      "name": "Fine-tuned MiniLM, hard labels (CE)",
+      "alpha": 0.0,
+      "epoch": 3,
+      "threshold": 0.42,
+      "temperature": 1.0,
+      "dev_macro_f1": 0.8039873107574859,
+      "test_macro_f1": 0.8104114682714418,
+      "test_macro_f1_ci95": [
+        0.7961744986086617,
+        0.8236519363610371
+      ],
+      "test_macro_f1_at_0.5": 0.809490469121076,
+      "test_accuracy": 0.8605,
+      "test_macro_f1_unanimous": 0.8713100255238322,
+      "test_macro_f1_split_votes": 0.6431495216334111,
+      "test_soft_ce": 0.4557419543669481,
+      "test_soft_kl": 0.31491319463172074,
+      "test_brier_vs_annotators": 0.07939605688264495,
+      "test_ece": 0.06730777852609754,
+      "test_corr_with_annotator_share": 0.7137803995677544,
+      "train_minutes": 16.3
+    },
+    {
+      "name": "Fine-tuned MiniLM, hard labels (CE), T=1.75",
+      "alpha": 0.0,
+      "epoch": 3,
+      "threshold": 0.42,
+      "temperature": 1.75,
+      "dev_macro_f1": 0.8039873107574859,
+      "test_macro_f1": 0.8104114682714418,
+      "test_macro_f1_ci95": [
+        0.7961744986086617,
+        0.8236519363610371
+      ],
+      "test_macro_f1_at_0.5": 0.809490469121076,
+      "test_accuracy": 0.8605,
+      "test_macro_f1_unanimous": 0.8713100255238322,
+      "test_macro_f1_split_votes": 0.6431495216334111,
+      "test_soft_ce": 0.37814314131361126,
+      "test_soft_kl": 0.23731438157838394,
+      "test_brier_vs_annotators": 0.06864397400103307,
+      "test_ece": 0.048042471408844004,
+      "test_corr_with_annotator_share": 0.7298332416539778,
+      "train_minutes": 16.3
+    },
+    {
+      "name": "Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard",
+      "alpha": 0.7,
+      "epoch": 2,
+      "threshold": 0.26,
+      "temperature": 1.0,
+      "dev_macro_f1": 0.8098155992892835,
+      "test_macro_f1": 0.806474853227463,
+      "test_macro_f1_ci95": [
+        0.7921930654697671,
+        0.8197975287688377
+      ],
+      "test_macro_f1_at_0.5": 0.8066612416388201,
+      "test_accuracy": 0.8485,
+      "test_macro_f1_unanimous": 0.8618075389260185,
+      "test_macro_f1_split_votes": 0.642818085239345,
+      "test_soft_ce": 0.3755651764136661,
+      "test_soft_kl": 0.23473641667843878,
+      "test_brier_vs_annotators": 0.06611962216557356,
+      "test_ece": 0.02524317417759448,
+      "test_corr_with_annotator_share": 0.7416396965902781,
+      "train_minutes": 16.4
+    },
+    {
+      "name": "Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard, T=1.3",
+      "alpha": 0.7,
+      "epoch": 2,
+      "threshold": 0.26,
+      "temperature": 1.3,
+      "dev_macro_f1": 0.8098155992892835,
+      "test_macro_f1": 0.806474853227463,
+      "test_macro_f1_ci95": [
+        0.7921930654697671,
+        0.8197975287688377
+      ],
+      "test_macro_f1_at_0.5": 0.8066612416388201,
+      "test_accuracy": 0.8485,
+      "test_macro_f1_unanimous": 0.8618075389260185,
+      "test_macro_f1_split_votes": 0.642818085239345,
+      "test_soft_ce": 0.36108714063395747,
+      "test_soft_kl": 0.22025838089873015,
+      "test_brier_vs_annotators": 0.06343563575686643,
+      "test_ece": 0.027784020367078482,
+      "test_corr_with_annotator_share": 0.7463393455209129,
+      "train_minutes": 16.4
+    },
+    {
+      "name": "Fine-tuned MiniLM, soft labels (KL)",
+      "alpha": 1.0,
+      "epoch": 2,
+      "threshold": 0.34,
+      "temperature": 1.0,
+      "dev_macro_f1": 0.8094511549057004,
+      "test_macro_f1": 0.8105043111931447,
+      "test_macro_f1_ci95": [
+        0.7954104644855449,
+        0.8242651538628568
+      ],
+      "test_macro_f1_at_0.5": 0.805474008836699,
+      "test_accuracy": 0.8575,
+      "test_macro_f1_unanimous": 0.8730893346088726,
+      "test_macro_f1_split_votes": 0.6364320240724735,
+      "test_soft_ce": 0.37038736989205545,
+      "test_soft_kl": 0.22955861015682813,
+      "test_brier_vs_annotators": 0.06535407974630734,
+      "test_ece": 0.017433639868162577,
+      "test_corr_with_annotator_share": 0.7423708687837017,
+      "train_minutes": 16.1
+    },
+    {
+      "name": "Fine-tuned MiniLM, soft labels (KL), T=1.2",
+      "alpha": 1.0,
+      "epoch": 2,
+      "threshold": 0.34,
+      "temperature": 1.2,
+      "dev_macro_f1": 0.8094511549057004,
+      "test_macro_f1": 0.8105043111931447,
+      "test_macro_f1_ci95": [
+        0.7954104644855449,
+        0.8242651538628568
+      ],
+      "test_macro_f1_at_0.5": 0.805474008836699,
+      "test_accuracy": 0.8575,
+      "test_macro_f1_unanimous": 0.8730893346088726,
+      "test_macro_f1_split_votes": 0.6364320240724735,
+      "test_soft_ce": 0.36140007326068974,
+      "test_soft_kl": 0.22057131352546241,
+      "test_brier_vs_annotators": 0.06370266036837363,
+      "test_ece": 0.018085180330090222,
+      "test_corr_with_annotator_share": 0.7452181979250896,
+      "train_minutes": 16.1
+    }
+  ],
+  "paired_vs_finetuned_hard": {
+    "Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard minus fine-tuned hard": {
+      "diff": -0.003936615043978797,
+      "ci95": [
+        -0.013621037590951457,
+        0.006221617620990383
+      ]
+    },
+    "Fine-tuned MiniLM, soft labels (KL) minus fine-tuned hard": {
+      "diff": 9.284292170286257e-05,
+      "ci95": [
+        -0.009390644292099903,
+        0.00952796832158509
+      ]
+    }
+  }
+}

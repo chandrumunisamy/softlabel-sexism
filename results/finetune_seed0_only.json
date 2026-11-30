@@ -1,0 +1,54 @@
+{
+  "model": "models/all-MiniLM-L6-v2",
+  "epochs_max": 3,
+  "seed": 0,
+  "results": [
+    {
+      "name": "Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard",
+      "alpha": 0.7,
+      "epoch": 3,
+      "threshold": 0.57,
+      "temperature": 1.0,
+      "dev_macro_f1": 0.8033319852634868,
+      "test_macro_f1": 0.8142293798342832,
+      "test_macro_f1_ci95": [
+        0.7993221042619649,
+        0.8277407811955573
+      ],
+      "test_macro_f1_at_0.5": 0.8123505309172581,
+      "test_accuracy": 0.86775,
+      "test_macro_f1_unanimous": 0.8795763730265753,
+      "test_macro_f1_split_votes": 0.6402164487148357,
+      "test_soft_ce": 0.3828537312477905,
+      "test_soft_kl": 0.24202497151256316,
+      "test_brier_vs_annotators": 0.0691459141667512,
+      "test_ece": 0.037225490040145824,
+      "test_corr_with_annotator_share": 0.7369239505225557,
+      "train_minutes": 16.3
+    },
+    {
+      "name": "Fine-tuned MiniLM, mixed 0.7 soft + 0.3 hard, T=1.35",
+      "alpha": 0.7,
+      "epoch": 3,
+      "threshold": 0.57,
+      "temperature": 1.35,
+      "dev_macro_f1": 0.8033319852634868,
+      "test_macro_f1": 0.8142293798342832,
+      "test_macro_f1_ci95": [
+        0.7993221042619649,
+        0.8277407811955573
+      ],
+      "test_macro_f1_at_0.5": 0.8123505309172581,
+      "test_accuracy": 0.86775,
+      "test_macro_f1_unanimous": 0.8795763730265753,
+      "test_macro_f1_split_votes": 0.6402164487148357,
+      "test_soft_ce": 0.36457163525388264,
+      "test_soft_kl": 0.22374287551865532,
+      "test_brier_vs_annotators": 0.06563158988583,
+      "test_ece": 0.050293406751006846,
+      "test_corr_with_annotator_share": 0.7428305333897883,
+      "train_minutes": 16.3
+    }
+  ],
+  "paired_vs_finetuned_hard": {}
+}

@@ -1,0 +1,211 @@
+{
+  "splits": {
+    "train": 14000,
+    "dev": 2000,
+    "test": 4000
+  },
+  "results": [
+    {
+      "name": "majority class (never sexist)",
+      "threshold": 0.25,
+      "dev_macro_f1": 0.43084803642572567,
+      "test_macro_f1": 0.4310099573257468,
+      "test_macro_f1_ci95": [
+        0.42660550458715596,
+        0.4351080355881938
+      ],
+      "test_macro_f1_at_0.5": 0.4310099573257468,
+      "test_accuracy": 0.7575,
+      "test_macro_f1_unanimous": 0.4451371571072319,
+      "test_macro_f1_split_votes": 0.375,
+      "test_soft_ce": 0.5733570370823421,
+      "test_soft_kl": 0.43252827734711474,
+      "test_brier_vs_annotators": 0.14330816666666663,
+      "test_ece": 0.0004999999999999172,
+      "test_corr_with_annotator_share": -5.71456867019495e-17
+    },
+    {
+      "name": "TF-IDF + LR (hard labels)",
+      "threshold": 0.31,
+      "dev_macro_f1": 0.7672756966418292,
+      "test_macro_f1": 0.7681475364546597,
+      "test_macro_f1_ci95": [
+        0.7529264355315382,
+        0.7830670755930647
+      ],
+      "test_macro_f1_at_0.5": 0.7576100349445534,
+      "test_accuracy": 0.82675,
+      "test_macro_f1_unanimous": 0.8204114551820589,
+      "test_macro_f1_split_votes": 0.6160811177886403,
+      "test_soft_ce": 0.4252892181552474,
+      "test_soft_kl": 0.2844604584200201,
+      "test_brier_vs_annotators": 0.0828153941441679,
+      "test_ece": 0.019110243959457433,
+      "test_corr_with_annotator_share": 0.6549026042725028,
+      "C": 4.0
+    },
+    {
+      "name": "Encoder + LR, hard labels (CE)",
+      "threshold": 0.38,
+      "dev_macro_f1": 0.7119567976641561,
+      "test_macro_f1": 0.7097587382515356,
+      "test_macro_f1_ci95": [
+        0.6936256335546231,
+        0.7259343632853652
+      ],
+      "test_macro_f1_at_0.5": 0.687615642286269,
+      "test_accuracy": 0.79075,
+      "test_macro_f1_unanimous": 0.7639612780737834,
+      "test_macro_f1_split_votes": 0.5517973231621407,
+      "test_soft_ce": 0.4594389575392028,
+      "test_soft_kl": 0.3186101978039755,
+      "test_brier_vs_annotators": 0.09997729253048213,
+      "test_ece": 0.010333824917674067,
+      "test_corr_with_annotator_share": 0.551243802371024,
+      "C": 16.0,
+      "alpha": 0.0,
+      "train_seconds_grid": 6.0
+    },
+    {
+      "name": "Encoder + LR, hard labels (CE), T=1.15",
+      "threshold": 0.38,
+      "dev_macro_f1": 0.7119567976641561,
+      "test_macro_f1": 0.7097587382515356,
+      "test_macro_f1_ci95": [
+        0.6936256335546231,
+        0.7259343632853652
+      ],
+      "test_macro_f1_at_0.5": 0.687615642286269,
+      "test_accuracy": 0.79075,
+      "test_macro_f1_unanimous": 0.7639612780737834,
+      "test_macro_f1_split_votes": 0.5517973231621407,
+      "test_soft_ce": 0.4573227286130423,
+      "test_soft_kl": 0.316493968877815,
+      "test_brier_vs_annotators": 0.0994469876856647,
+      "test_ece": 0.02246998846903444,
+      "test_corr_with_annotator_share": 0.5520915487108763,
+      "C": 16.0,
+      "alpha": 0.0,
+      "temperature": 1.15
+    },
+    {
+      "name": "Encoder + LR, mixed 0.7 soft + 0.3 hard",
+      "threshold": 0.37,
+      "dev_macro_f1": 0.7185916553358951,
+      "test_macro_f1": 0.7161778618732261,
+      "test_macro_f1_ci95": [
+        0.7003990684408368,
+        0.7317792644054719
+      ],
+      "test_macro_f1_at_0.5": 0.6897703990723534,
+      "test_accuracy": 0.79,
+      "test_macro_f1_unanimous": 0.7699949853078316,
+      "test_macro_f1_split_votes": 0.556214220660942,
+      "test_soft_ce": 0.45284413659254397,
+      "test_soft_kl": 0.3120153768573166,
+      "test_brier_vs_annotators": 0.09807049225599872,
+      "test_ece": 0.010990408995188777,
+      "test_corr_with_annotator_share": 0.561201219424377,
+      "C": 16.0,
+      "alpha": 0.7,
+      "train_seconds_grid": 6.0
+    },
+    {
+      "name": "Encoder + LR, mixed 0.7 soft + 0.3 hard, T=1.05",
+      "threshold": 0.37,
+      "dev_macro_f1": 0.7185916553358951,
+      "test_macro_f1": 0.7161778618732261,
+      "test_macro_f1_ci95": [
+        0.7003990684408368,
+        0.7317792644054719
+      ],
+      "test_macro_f1_at_0.5": 0.6897703990723534,
+      "test_accuracy": 0.79,
+      "test_macro_f1_unanimous": 0.7699949853078316,
+      "test_macro_f1_split_votes": 0.556214220660942,
+      "test_soft_ce": 0.4526732131498089,
+      "test_soft_kl": 0.31184445341458156,
+      "test_brier_vs_annotators": 0.09798475067732865,
+      "test_ece": 0.018236782785505057,
+      "test_corr_with_annotator_share": 0.561428677697091,
+      "C": 16.0,
+      "alpha": 0.7,
+      "temperature": 1.05
+    },
+    {
+      "name": "Encoder + LR, soft labels (KL)",
+      "threshold": 0.36,
+      "dev_macro_f1": 0.7149101654278207,
+      "test_macro_f1": 0.7103413540677045,
+      "test_macro_f1_ci95": [
+        0.6942357521258014,
+        0.7256996917438343
+      ],
+      "test_macro_f1_at_0.5": 0.6868146567536697,
+      "test_accuracy": 0.78225,
+      "test_macro_f1_unanimous": 0.7605677236816426,
+      "test_macro_f1_split_votes": 0.5567994572065522,
+      "test_soft_ce": 0.4534303937390796,
+      "test_soft_kl": 0.3126016340038523,
+      "test_brier_vs_annotators": 0.09833550694246625,
+      "test_ece": 0.019317889099940658,
+      "test_corr_with_annotator_share": 0.559321193775718,
+      "C": 16.0,
+      "alpha": 1.0,
+      "train_seconds_grid": 5.2
+    },
+    {
+      "name": "Encoder + LR, soft labels (KL), T=1.0",
+      "threshold": 0.36,
+      "dev_macro_f1": 0.7149101654278207,
+      "test_macro_f1": 0.7103413540677045,
+      "test_macro_f1_ci95": [
+        0.6942357521258014,
+        0.7256996917438343
+      ],
+      "test_macro_f1_at_0.5": 0.6868146567536697,
+      "test_accuracy": 0.78225,
+      "test_macro_f1_unanimous": 0.7605677236816426,
+      "test_macro_f1_split_votes": 0.5567994572065522,
+      "test_soft_ce": 0.4534303937390796,
+      "test_soft_kl": 0.3126016340038523,
+      "test_brier_vs_annotators": 0.09833550694246625,
+      "test_ece": 0.019317889099940658,
+      "test_corr_with_annotator_share": 0.559321193775718,
+      "C": 16.0,
+      "alpha": 1.0,
+      "temperature": 1.0
+    }
+  ],
+  "paired_vs_hard_head": {
+    "majority minus hard-label head": {
+      "diff": -0.27874878092578875,
+      "ci95": [
+        -0.2958241766738668,
+        -0.26187030719687626
+      ]
+    },
+    "tfidf minus hard-label head": {
+      "diff": 0.05838879820312415,
+      "ci95": [
+        0.04095677463974434,
+        0.07541834855813367
+      ]
+    },
+    "Encoder + LR, mixed 0.7 soft + 0.3 hard minus hard-label head": {
+      "diff": 0.0064191236216905034,
+      "ci95": [
+        -0.001739491679255023,
+        0.01457313832678353
+      ]
+    },
+    "Encoder + LR, soft labels (KL) minus hard-label head": {
+      "diff": 0.0005826158161689188,
+      "ci95": [
+        -0.008796792692463251,
+        0.010047668459784553
+      ]
+    }
+  },
+  "shipped": "Encoder + LR, mixed 0.7 soft + 0.3 hard"
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Try a small model trained on how people voted, and compare three ways to teach it.">
+<link rel="icon" href="icon.png" type="image/png"><title>Softlabel — Model lab</title><link rel="stylesheet" href="site.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="shell top"><a href="./" class="brand"><span aria-hidden="true">◐</span> Softlabel</a><nav aria-label="Page"><a href="#experiment">Results</a><a href="https://github.com/chandrumunisamy/softlabel-sexism">Source</a></nav></header>
+<main class="shell">
+<section class="intro" aria-labelledby="title">
+<div><p class="kicker">A STUDY IN ANNOTATOR DISAGREEMENT</p><h1 id="title">When annotators<br class="desktop"> disagree.</h1><p>Three annotators can read the same post and vote differently. What can a sexism classifier learn from the individual votes?</p></div>
+<aside class="finding"><p class="kicker">THREE TRAINING SEEDS</p><p>Training on vote shares gave probabilities that better matched annotator votes. Gains in macro-F1 varied by seed.</p><a href="#experiment">Compare the results</a></aside>
+</section>
+<section class="lab" aria-labelledby="lab-title">
+<form id="classify" class="input">
+<h2 id="lab-title">Try the classifier</h2>
+<div class="samples" role="group" aria-label="Load an example"><button type="button" data-case="explicit" aria-pressed="true">Explicit sexism</button><button type="button" data-case="miss" aria-pressed="false">Known miss</button></div>
+<label for="post">English text</label>
+<textarea id="post" rows="3" maxlength="2000" required placeholder="Enter an English post" aria-describedby="input-help">Women are too emotional to be leaders.</textarea>
+<div class="actions"><button class="primary" type="submit">Classify text</button><p id="input-help">First run downloads ~34 MB. Inference runs in this browser.</p></div>
+<p class="error" id="error" role="alert" hidden></p>
+</form>
+<div class="output" aria-live="polite">
+<p class="kicker" id="origin">SAVED CHECKPOINT EXAMPLE</p>
+<h2 id="prediction">Sexist</h2><p id="detail">Mixed-label MiniLM</p>
+<div class="meter-label"><span>Estimated sexist vote share</span><strong id="score">91.00%</strong></div>
+<div id="meter" class="meter" role="meter" aria-label="Estimated sexist vote share" aria-valuemin="0" aria-valuemax="100" aria-valuenow="91"><span></span></div>
+<p id="votes" class="votes">2.73 expected sexist votes out of 3</p>
+<p id="note" class="note">The vote estimate is a model output. The label uses the raw score and a threshold of 0.57.</p>
+</div>
+</section>
+<section class="experiment" id="experiment" aria-labelledby="experiment-title">
+<div><p class="kicker">EDOS TASK A / 4,000 TEST POSTS</p><h2 id="experiment-title">The experiment</h2><p>Fine-tuned MiniLM, mean across three seeds. Select a metric to see what changed with the training objective.</p></div>
+<div class="chart-block"><div class="tabs" role="group" aria-label="Choose metric"><button type="button" data-metric="kl" aria-pressed="true">Vote fit (KL)</button><button type="button" data-metric="f1" aria-pressed="false">Macro-F1</button></div><div id="chart"></div><p id="direction"></p></div>
+</section>
+<footer>Research demo · English only · 128-token input limit</footer>
+</main>
+</body></html>
